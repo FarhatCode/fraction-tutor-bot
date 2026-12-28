@@ -1,0 +1,9 @@
+{
+  "name": "plugin-computer-use-openai-bundled",
+  "private": true,
+  "scripts": {
+    "deploy": "tgcloud push",
+    "status": "tgcloud status",
+    "run": "tgcloud run"
+  }
+}
