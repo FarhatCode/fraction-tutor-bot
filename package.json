@@ -8,11 +8,26 @@
   "dependencies": {
     "@netlify/database": "^2.0.4",
     "@netlify/server": "^0.1.6",
+    "@tgcloud/cli": "^0.3.0",
     "drizzle-orm": "^1.0.0-beta.22"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "drizzle-kit": "^1.0.0-beta.22",
     "typescript": "^7.0.2"
-  }
+  },
+  "version": "1.0.0",
+  "description": "Бот работает на Netlify круглосуточно: Telegram отправляет сообщения на сайт (вебхук), а прогресс учеников и новые уроки хранятся в базе данных Netlify Database.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FarhatCode/fraction-tutor-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FarhatCode/fraction-tutor-bot/issues"
+  },
+  "homepage": "https://github.com/FarhatCode/fraction-tutor-bot#readme"
 }
